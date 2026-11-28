@@ -26,7 +26,15 @@
 ## Upcoming Features (Roadmap)
 
 - **Cloud Photo & Drive Integrations** — Connect and browse your media across **Google Drive**, **Google Photos**, **Microsoft OneDrive**, and **Dropbox** in one unified gallery.
+- **Built-in File Converter** — Quickly convert images and videos (such as HEIC, RAW, PNG, WebP, or video clips) into widely compatible formats right from your gallery.
 - **Powerful Smart Cleaning Tools** — Deeper automated photo management tools to surface blurry/unused shots, reclaim storage fast, and keep huge collections organized effortlessly.
+
+## Supported Formats
+
+- **Standard Images**: `.jpg`, `.jpeg`, `.png`, `.webp`, `.gif`
+- **High-Efficiency (HEIF / Apple)**: `.heic`, `.heif`
+- **Camera RAW**: `.cr2`, `.cr3` (Canon), `.nef` (Nikon), `.arw` (Sony), `.dng` (Adobe / Mobile / Leica), `.orf` (Olympus), `.rw2` (Panasonic), `.pef` (Pentax), `.raf` (Fujifilm)
+- **Videos**: `.mp4`, `.m4v`, `.mov`, `.webm`, `.mkv`, `.avi`, `.wmv`, `.mts` (AVCHD / MPEG-TS)
 
 ## Supported Platforms
 
