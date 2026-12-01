@@ -16,6 +16,14 @@
 
 **WinGallery** is a fast, local-first photo and video organizer built for **Windows 10 and Windows 11 (64-bit x64)**. Browse, organize, map, search, clean up, and optionally sync your photo and video libraries effortlessly without forced cloud uploads or tracking.
 
+## What's New in v1.2.2
+
+- **Google Drive Two-Way Sync & Multi-Account Support** — Connect multiple Google Drive accounts, choose which account to use when mounting a folder, drag and drop photos straight into synced folders to upload them, and delete synced photos from WinGallery to move them to Drive Trash.
+- **Refresh Sync & Auto Sync** — Detect newly added cloud photos (shown with a blue cloud badge), download missing items on demand with **Refresh Sync**, or enable **Auto Sync** per folder or globally in Settings.
+- **iCloud for Windows & Sidebar Shortcut** — Index `iCloud Photos` / `iCloud Drive` folders via iCloud for Windows, and launch cloud setup anytime from the new **Add Cloud Folder** button in the sidebar.
+- **Account Disconnect & Security** — Disconnecting a Google Drive account automatically unmounts its linked folders, and OAuth credentials are stored encrypted in the backend.
+- **UI & Theme Polish** — Matched button heights in the Folders tab, sharper red delete/unmount buttons in the light theme, and kept titlebar window controls visible and accessible when modals blur the background.
+
 ## Key Features
 
 - **Timeline & Folder Albums** — Switch cleanly between chronological timelines and folder collections (Preview Strip or Folder Cover view) with adjustable grid zoom and smart tab memory.
